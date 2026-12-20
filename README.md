@@ -20,9 +20,9 @@ It follows on from my [Qubit Decoherence Simulator](https://github.com/rohansahi
 
 | index | state | description |
 |---|---|---|
-| 0, 1, 2 | `|g, 0⟩, |g, +1⟩, |g, −1⟩` | ³A₂ ground-state spin triplet |
-| 3, 4, 5 | `|e, 0⟩, |e, +1⟩, |e, −1⟩` | ³E excited-state spin triplet |
-| 6 | `|S⟩` | metastable singlet (¹A₁/¹E lumped) |
+| 0, 1, 2 | `\|g, 0⟩, \|g, +1⟩, \|g, −1⟩` | ³A₂ ground-state spin triplet |
+| 3, 4, 5 | `\|e, 0⟩, \|e, +1⟩, \|e, −1⟩` | ³E excited-state spin triplet |
+| 6 | `\|S⟩` | metastable singlet (¹A₁/¹E lumped) |
 
 The density matrix evolves under the Lindblad master equation
 
@@ -34,14 +34,14 @@ $$\dot\rho = -i[H,\rho] + \sum_k \left(L_k\rho L_k^\dagger - \tfrac12\{L_k^\dagg
 
 | process | operator | rate (MHz) |
 |---|---|---|
-| optical pumping (spin-conserving) | `|e,m⟩⟨g,m|` | β·k_r |
-| radiative decay (spin-conserving) | `|g,m⟩⟨e,m|` | k_r = 63.2 |
-| ISC from `ms = 0` | `|S⟩⟨e,0|` | 12.6 |
-| ISC from `ms = ±1` | `|S⟩⟨e,±1|` | 80.0 |
-| singlet → `ms = 0` | `|g,0⟩⟨S|` | 3.1 |
-| singlet → `ms = ±1` | `|g,±1⟩⟨S|` | 2.6 each |
-| spin-lattice relaxation | `|g,0⟩⟨g,±1|` and reverse | 1/T₁ (T₁ = 5 ms) |
-| pure dephasing | `|g,±1⟩⟨g,±1|` | 2/T₂* (T₂* = 1 µs) |
+| optical pumping (spin-conserving) | `\|e,m⟩⟨g,m\|` | β·k_r |
+| radiative decay (spin-conserving) | `\|g,m⟩⟨e,m\|` | k_r = 63.2 |
+| ISC from `ms = 0` | `\|S⟩⟨e,0\|` | 12.6 |
+| ISC from `ms = ±1` | `\|S⟩⟨e,±1\|` | 80.0 |
+| singlet → `ms = 0` | `\|g,0⟩⟨S\|` | 3.1 |
+| singlet → `ms = ±1` | `\|g,±1⟩⟨S\|` | 2.6 each |
+| spin-lattice relaxation | `\|g,0⟩⟨g,±1\|` and reverse | 1/T₁ (T₁ = 5 ms) |
+| pure dephasing | `\|g,±1⟩⟨g,±1\|` | 2/T₂* (T₂* = 1 µs) |
 
 The photodynamic rates are the room-temperature single-NV values from Tetienne *et al.*, NJP **14**, 103033 (2012). The model has only one way to polarise the spin. The `ms = ±1` excited states cross into the singlet about 6× faster than `ms = 0`, and the singlet decays preferentially to `ms = 0`. The same asymmetry makes `ms = ±1` darker, which is what lets you read out the spin optically.
 

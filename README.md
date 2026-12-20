@@ -186,6 +186,3 @@ figures/            generated figures
 4. L. Robledo *et al.*, "Spin dynamics in the optical cycle of single nitrogen-vacancy centres in diamond", *New J. Phys.* **13**, 025013 (2011).
 5. M. W. Doherty *et al.*, "The nitrogen-vacancy colour centre in diamond", *Phys. Rep.* **528**, 1 (2013).
 6. J. R. Johansson, P. D. Nation, F. Nori, "QuTiP 2", *Comput. Phys. Commun.* **184**, 1234 (2013).
-
-## License
-MIT

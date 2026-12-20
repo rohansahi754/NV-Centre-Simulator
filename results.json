@@ -1,0 +1,48 @@
+{
+  "gslac_mT": 102.40856378233721,
+  "eslac_mT": 50.66904549509367,
+  "maser_field_mT_for_9p2GHz": 430.6868867082962,
+  "odmr_5mT": {
+    "f0_MHz": 2729.875897384365,
+    "expected_f0_MHz": 2729.875,
+    "contrast": 0.1452096194129224,
+    "fwhm_MHz": 4.398844512070241
+  },
+  "zeeman_splitting_10mT_MHz": {
+    "simulated": 560.2909090909088,
+    "expected_2gammaB": 560.5
+  },
+  "sensitivity_optimum": {
+    "beta": 0.01995262314968881,
+    "rabi_MHz": 0.22586355207213762,
+    "contrast": 0.11274470890569599,
+    "fwhm_MHz": 1.2538505833582594
+  },
+  "min_linewidth_MHz": 0.7550104982574425,
+  "T2star_limit_FWHM_MHz": 0.3183098861837907,
+  "polarisation_saturated": 0.667061572556054,
+  "readout_contrast_300ns": 0.4695050564601082,
+  "rabi": {
+    "rabi5.0_det0.0": {
+      "fit_MHz": 4.996289176340781,
+      "expected_MHz": 5.0
+    },
+    "rabi5.0_det4.0": {
+      "fit_MHz": 6.382880650698645,
+      "expected_MHz": 6.4031242374328485
+    },
+    "rabi2.0_det0.0": {
+      "fit_MHz": 1.991160929988473,
+      "expected_MHz": 2.0
+    }
+  },
+  "max_lindblad_vs_rate_eq_PL_diff": 0.016411495203930038,
+  "PL_at_100mT_60deg": 0.6893499792103317,
+  "maser": {
+    "field_mT": 430.6868867082962,
+    "norm_inversion_saturated": 0.600477864002418,
+    "pump_rate_for_half_inversion_s-1_T1_5ms": 1540.29982969068,
+    "norm_inversion_at_5deg": 0.4697438602174929,
+    "norm_inversion_at_10deg": 0.2733445261058979
+  }
+}
